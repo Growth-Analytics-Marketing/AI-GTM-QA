@@ -41,3 +41,7 @@ Nothing is published to the live GTM container by the skill. Edits stay in the w
 ## Licence
 
 MIT
+
+## Maintained by
+
+Built by [Growth Analytics Marketing](https://www.growthanalyticsmarketing.com/) and the [Vendo](https://vendodata.com) team. Explore more open-source analytics & growth tools on the [Vendo Open Source hub](https://vendodata.com/open-source).
